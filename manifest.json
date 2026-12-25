@@ -6,7 +6,7 @@
       "chipFamily": "ESP32-P4",
       "ota": {
         "path": "https://github.com/AVATTO-smart/I-Feel-HA-XS01-Control-Panel/releases/download/v0.0.3/firmware.ota.bin",
-        "md5": "08907b39a79e4c359eecba0afffe6dc5"
+        "md5": "5385ab9c4b5f2ca26e03b5c15ef9b711"
       }
     }
   ]
